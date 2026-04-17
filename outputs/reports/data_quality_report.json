@@ -1,0 +1,30 @@
+{
+  "row_count": 2500,
+  "column_count": 21,
+  "missing_pct_by_column": {
+    "job_title": 0.0,
+    "company": 0.0,
+    "location": 0.0,
+    "salary": 0.0,
+    "experience_level": 0.0,
+    "employment_type": 0.0,
+    "remote_status": 0.0,
+    "skills": 0.0,
+    "posting_date": 0.0,
+    "industry": 0.0,
+    "layoffs_or_hiring_signal": 0.0,
+    "skills_clean": 0.0,
+    "skill_count": 0.0,
+    "country": 0.0,
+    "city": 0.0,
+    "posting_year": 0.0,
+    "posting_month": 0.0,
+    "posting_quarter": 0.0,
+    "year_month": 0.0,
+    "is_remote": 0.0,
+    "job_family": 0.0
+  },
+  "duplicates_removed": 0,
+  "unique_companies": 10,
+  "unique_titles": 12
+}

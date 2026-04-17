@@ -1,0 +1,17 @@
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+scikit-learn
+imbalanced-learn
+xgboost
+shap
+optuna
+mlflow
+streamlit
+joblib
+pytest
+pre-commit
+ruff
+black

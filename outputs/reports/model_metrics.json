@@ -1,0 +1,638 @@
+{
+  "project": "AI & Data Science Job Market Intelligence Platform",
+  "kpis": {
+    "total_postings": 2500,
+    "unique_roles": 12,
+    "unique_companies": 10,
+    "median_salary": 165144.3,
+    "avg_salary": 162040.43846,
+    "remote_share_pct": 43.68
+  },
+  "data_quality": {
+    "row_count": 2500,
+    "column_count": 21,
+    "missing_pct_by_column": {
+      "job_title": 0.0,
+      "company": 0.0,
+      "location": 0.0,
+      "salary": 0.0,
+      "experience_level": 0.0,
+      "employment_type": 0.0,
+      "remote_status": 0.0,
+      "skills": 0.0,
+      "posting_date": 0.0,
+      "industry": 0.0,
+      "layoffs_or_hiring_signal": 0.0,
+      "skills_clean": 0.0,
+      "skill_count": 0.0,
+      "country": 0.0,
+      "city": 0.0,
+      "posting_year": 0.0,
+      "posting_month": 0.0,
+      "posting_quarter": 0.0,
+      "year_month": 0.0,
+      "is_remote": 0.0,
+      "job_family": 0.0
+    },
+    "duplicates_removed": 0,
+    "unique_companies": 10,
+    "unique_titles": 12
+  },
+  "figures": {
+    "salary_distribution": "C:\\Users\\mert\\Downloads\\ai-data-science-job-market-intelligence-platform\\outputs\\figures\\salary_distribution.png",
+    "top_roles": "C:\\Users\\mert\\Downloads\\ai-data-science-job-market-intelligence-platform\\outputs\\figures\\top_roles.png",
+    "remote_vs_salary": "C:\\Users\\mert\\Downloads\\ai-data-science-job-market-intelligence-platform\\outputs\\figures\\remote_vs_salary.png",
+    "experience_vs_salary": "C:\\Users\\mert\\Downloads\\ai-data-science-job-market-intelligence-platform\\outputs\\figures\\experience_vs_salary.png",
+    "country_salary_comparison": "C:\\Users\\mert\\Downloads\\ai-data-science-job-market-intelligence-platform\\outputs\\figures\\country_salary_comparison.png",
+    "posting_trends_over_time": "C:\\Users\\mert\\Downloads\\ai-data-science-job-market-intelligence-platform\\outputs\\figures\\posting_trends_over_time.png",
+    "top_skills": "C:\\Users\\mert\\Downloads\\ai-data-science-job-market-intelligence-platform\\outputs\\figures\\top_skills.png",
+    "job_family_distribution": "C:\\Users\\mert\\Downloads\\ai-data-science-job-market-intelligence-platform\\outputs\\figures\\job_family_distribution.png"
+  },
+  "salary_model": {
+    "baseline": {
+      "mae": 30679.7597782,
+      "rmse": 38405.31552309767,
+      "r2": -0.00042488467777568317
+    },
+    "model": {
+      "selected_model": "xgboost",
+      "mae": 18345.841110625,
+      "rmse": 22542.226340114754,
+      "r2": 0.6553363974038652,
+      "cv_rmse_mean": 22309.89276407364,
+      "cv_rmse_std": 583.5376324920695
+    },
+    "optuna_xgboost_best_params": {
+      "n_estimators": 291,
+      "max_depth": 5,
+      "learning_rate": 0.02102017193433386,
+      "subsample": 0.9006465178918153,
+      "colsample_bytree": 0.8596088278236189,
+      "reg_lambda": 1.452931173631406
+    },
+    "candidate_models": {
+      "random_forest": {
+        "mae": 18631.15316823248,
+        "rmse": 23295.0653224107,
+        "r2": 0.6319306313982047,
+        "cv_rmse_mean": 23019.677086072148,
+        "cv_rmse_std": 614.4287975742437
+      },
+      "xgboost": {
+        "mae": 18345.841110625,
+        "rmse": 22542.226340114754,
+        "r2": 0.6553363974038652,
+        "cv_rmse_mean": 22309.89276407364,
+        "cv_rmse_std": 583.5376324920695
+      }
+    },
+    "feature_importance": [
+      {
+        "feature": "cat__job_family_Analytics",
+        "importance": 0.16802924871444702
+      },
+      {
+        "feature": "cat__city_Bangalore",
+        "importance": 0.08956447243690491
+      },
+      {
+        "feature": "cat__city_Istanbul",
+        "importance": 0.06465765088796616
+      },
+      {
+        "feature": "cat__job_title_Data Analyst",
+        "importance": 0.056391190737485886
+      },
+      {
+        "feature": "cat__country_Turkey",
+        "importance": 0.03322536125779152
+      },
+      {
+        "feature": "cat__job_title_Business Intelligence Analyst",
+        "importance": 0.033121753484010696
+      },
+      {
+        "feature": "cat__job_family_Data Science",
+        "importance": 0.03287409245967865
+      },
+      {
+        "feature": "cat__job_family_Engineering",
+        "importance": 0.03107946179807186
+      },
+      {
+        "feature": "cat__country_USA",
+        "importance": 0.02131032384932041
+      },
+      {
+        "feature": "cat__country_India",
+        "importance": 0.020970739424228668
+      },
+      {
+        "feature": "cat__location_Turkey - Istanbul",
+        "importance": 0.018474983051419258
+      },
+      {
+        "feature": "cat__job_title_Analytics Engineer",
+        "importance": 0.01595681719481945
+      },
+      {
+        "feature": "cat__location_India - Bangalore",
+        "importance": 0.0146115031093359
+      },
+      {
+        "feature": "cat__job_title_Data Scientist",
+        "importance": 0.014094832353293896
+      },
+      {
+        "feature": "cat__job_title_Data Engineer",
+        "importance": 0.012447228655219078
+      },
+      {
+        "feature": "cat__job_title_Research Scientist",
+        "importance": 0.011503209359943867
+      },
+      {
+        "feature": "cat__job_title_Generative Ai Engineer",
+        "importance": 0.010899950750172138
+      },
+      {
+        "feature": "cat__job_title_Mlops Engineer",
+        "importance": 0.009609680622816086
+      },
+      {
+        "feature": "cat__job_title_Ai Engineer",
+        "importance": 0.004049280192703009
+      },
+      {
+        "feature": "num__is_remote",
+        "importance": 0.003349203383550048
+      }
+    ],
+    "holdout_predictions": [
+      {
+        "actual_salary": 29191.19,
+        "predicted_salary": 102504.359375,
+        "residual": -73313.169375,
+        "abs_error": 73313.169375
+      },
+      {
+        "actual_salary": 216138.66,
+        "predicted_salary": 159260.5,
+        "residual": 56878.16,
+        "abs_error": 56878.16
+      },
+      {
+        "actual_salary": 248766.7,
+        "predicted_salary": 192413.546875,
+        "residual": 56353.15312500001,
+        "abs_error": 56353.15312500001
+      },
+      {
+        "actual_salary": 234551.14,
+        "predicted_salary": 180745.25,
+        "residual": 53805.890000000014,
+        "abs_error": 53805.890000000014
+      },
+      {
+        "actual_salary": 217311.46,
+        "predicted_salary": 165263.5,
+        "residual": 52047.95999999999,
+        "abs_error": 52047.95999999999
+      },
+      {
+        "actual_salary": 200899.31,
+        "predicted_salary": 149221.859375,
+        "residual": 51677.450625,
+        "abs_error": 51677.450625
+      },
+      {
+        "actual_salary": 121615.72,
+        "predicted_salary": 70673.34375,
+        "residual": 50942.37625,
+        "abs_error": 50942.37625
+      },
+      {
+        "actual_salary": 237312.12,
+        "predicted_salary": 187614.375,
+        "residual": 49697.744999999995,
+        "abs_error": 49697.744999999995
+      },
+      {
+        "actual_salary": 226791.94,
+        "predicted_salary": 177509.828125,
+        "residual": 49282.111875,
+        "abs_error": 49282.111875
+      },
+      {
+        "actual_salary": 202665.23,
+        "predicted_salary": 153753.34375,
+        "residual": 48911.88625000001,
+        "abs_error": 48911.88625000001
+      },
+      {
+        "actual_salary": 188567.25,
+        "predicted_salary": 139911.78125,
+        "residual": 48655.46875,
+        "abs_error": 48655.46875
+      },
+      {
+        "actual_salary": 218372.51,
+        "predicted_salary": 170396.171875,
+        "residual": 47976.33812500001,
+        "abs_error": 47976.33812500001
+      },
+      {
+        "actual_salary": 239069.65,
+        "predicted_salary": 191121.65625,
+        "residual": 47947.993749999994,
+        "abs_error": 47947.993749999994
+      },
+      {
+        "actual_salary": 93088.54,
+        "predicted_salary": 140491.859375,
+        "residual": -47403.31937500001,
+        "abs_error": 47403.31937500001
+      },
+      {
+        "actual_salary": 188230.16,
+        "predicted_salary": 141318.46875,
+        "residual": 46911.69125,
+        "abs_error": 46911.69125
+      },
+      {
+        "actual_salary": 247954.15,
+        "predicted_salary": 201489.484375,
+        "residual": 46464.665624999994,
+        "abs_error": 46464.665624999994
+      },
+      {
+        "actual_salary": 219376.14,
+        "predicted_salary": 172935.625,
+        "residual": 46440.515000000014,
+        "abs_error": 46440.515000000014
+      },
+      {
+        "actual_salary": 256903.03,
+        "predicted_salary": 211416.828125,
+        "residual": 45486.201875,
+        "abs_error": 45486.201875
+      },
+      {
+        "actual_salary": 231434.16,
+        "predicted_salary": 186549.390625,
+        "residual": 44884.769375,
+        "abs_error": 44884.769375
+      },
+      {
+        "actual_salary": 221035.67,
+        "predicted_salary": 176423.640625,
+        "residual": 44612.02937500001,
+        "abs_error": 44612.02937500001
+      },
+      {
+        "actual_salary": 242437.86,
+        "predicted_salary": 198024.53125,
+        "residual": 44413.328749999986,
+        "abs_error": 44413.328749999986
+      },
+      {
+        "actual_salary": 194681.35,
+        "predicted_salary": 150503.296875,
+        "residual": 44178.053125000006,
+        "abs_error": 44178.053125000006
+      },
+      {
+        "actual_salary": 158628.71,
+        "predicted_salary": 202468.953125,
+        "residual": -43840.24312500001,
+        "abs_error": 43840.24312500001
+      },
+      {
+        "actual_salary": 246541.84,
+        "predicted_salary": 203159.140625,
+        "residual": 43382.699375,
+        "abs_error": 43382.699375
+      },
+      {
+        "actual_salary": 45635.66,
+        "predicted_salary": 88883.9453125,
+        "residual": -43248.2853125,
+        "abs_error": 43248.2853125
+      },
+      {
+        "actual_salary": 130257.76,
+        "predicted_salary": 173326.421875,
+        "residual": -43068.661875000005,
+        "abs_error": 43068.661875000005
+      },
+      {
+        "actual_salary": 235171.7,
+        "predicted_salary": 192139.578125,
+        "residual": 43032.12187500001,
+        "abs_error": 43032.12187500001
+      },
+      {
+        "actual_salary": 103141.42,
+        "predicted_salary": 146033.90625,
+        "residual": -42892.48625,
+        "abs_error": 42892.48625
+      },
+      {
+        "actual_salary": 111120.75,
+        "predicted_salary": 153978.96875,
+        "residual": -42858.21875,
+        "abs_error": 42858.21875
+      },
+      {
+        "actual_salary": 129042.52,
+        "predicted_salary": 171841.5,
+        "residual": -42798.979999999996,
+        "abs_error": 42798.979999999996
+      },
+      {
+        "actual_salary": 67143.99,
+        "predicted_salary": 109309.6796875,
+        "residual": -42165.689687499995,
+        "abs_error": 42165.689687499995
+      },
+      {
+        "actual_salary": 141565.32,
+        "predicted_salary": 183296.109375,
+        "residual": -41730.78937499999,
+        "abs_error": 41730.78937499999
+      },
+      {
+        "actual_salary": 148259.32,
+        "predicted_salary": 106649.5625,
+        "residual": 41609.75750000001,
+        "abs_error": 41609.75750000001
+      },
+      {
+        "actual_salary": 226611.36,
+        "predicted_salary": 185459.453125,
+        "residual": 41151.906874999986,
+        "abs_error": 41151.906874999986
+      },
+      {
+        "actual_salary": 226652.19,
+        "predicted_salary": 185528.5,
+        "residual": 41123.69,
+        "abs_error": 41123.69
+      },
+      {
+        "actual_salary": 193162.49,
+        "predicted_salary": 152039.265625,
+        "residual": 41123.22437499999,
+        "abs_error": 41123.22437499999
+      },
+      {
+        "actual_salary": 122910.13,
+        "predicted_salary": 163983.546875,
+        "residual": -41073.416874999995,
+        "abs_error": 41073.416874999995
+      },
+      {
+        "actual_salary": 70721.71,
+        "predicted_salary": 111720.5234375,
+        "residual": -40998.81343749999,
+        "abs_error": 40998.81343749999
+      },
+      {
+        "actual_salary": 41478.38,
+        "predicted_salary": 82412.8984375,
+        "residual": -40934.5184375,
+        "abs_error": 40934.5184375
+      },
+      {
+        "actual_salary": 182209.07,
+        "predicted_salary": 141275.640625,
+        "residual": 40933.42937500001,
+        "abs_error": 40933.42937500001
+      },
+      {
+        "actual_salary": 243032.92,
+        "predicted_salary": 202358.53125,
+        "residual": 40674.38875000001,
+        "abs_error": 40674.38875000001
+      },
+      {
+        "actual_salary": 213215.69,
+        "predicted_salary": 173101.6875,
+        "residual": 40114.0025,
+        "abs_error": 40114.0025
+      },
+      {
+        "actual_salary": 240029.81,
+        "predicted_salary": 199986.515625,
+        "residual": 40043.294375,
+        "abs_error": 40043.294375
+      },
+      {
+        "actual_salary": 211362.16,
+        "predicted_salary": 171863.421875,
+        "residual": 39498.738125,
+        "abs_error": 39498.738125
+      },
+      {
+        "actual_salary": 158322.46,
+        "predicted_salary": 118831.8515625,
+        "residual": 39490.60843749999,
+        "abs_error": 39490.60843749999
+      },
+      {
+        "actual_salary": 146337.51,
+        "predicted_salary": 185510.6875,
+        "residual": -39173.17749999999,
+        "abs_error": 39173.17749999999
+      },
+      {
+        "actual_salary": 208414.64,
+        "predicted_salary": 169395.375,
+        "residual": 39019.265000000014,
+        "abs_error": 39019.265000000014
+      },
+      {
+        "actual_salary": 163013.29,
+        "predicted_salary": 201333.921875,
+        "residual": -38320.63187499999,
+        "abs_error": 38320.63187499999
+      },
+      {
+        "actual_salary": 134042.71,
+        "predicted_salary": 172011.96875,
+        "residual": -37969.25875000001,
+        "abs_error": 37969.25875000001
+      },
+      {
+        "actual_salary": 117380.65,
+        "predicted_salary": 79505.7734375,
+        "residual": 37874.876562499994,
+        "abs_error": 37874.876562499994
+      }
+    ]
+  },
+  "experience_model": {
+    "baseline": {
+      "accuracy": 0.378,
+      "f1_weighted": 0.20737880986937587
+    },
+    "model": {
+      "selected_model": "smote_balanced_random_forest",
+      "accuracy": 0.334,
+      "f1_weighted": 0.3086143659679896,
+      "cv_f1_mean": 0.3025513173107469,
+      "cv_f1_std": 0.009363252934700665,
+      "val_f1_before_threshold_tuning": 0.27931213238663444,
+      "val_f1_after_threshold_tuning": 0.31607544169999346
+    },
+    "validation_candidate_scores": {
+      "logistic_regression": 0.2732287200965524,
+      "random_forest": 0.30865549346579363,
+      "ros_random_forest": 0.3000677415282678,
+      "smote_balanced_random_forest": 0.27931213238663444
+    },
+    "cv_candidate_scores": {
+      "logistic_regression": 0.2457609657803531,
+      "random_forest": 0.2961370562367914,
+      "ros_random_forest": 0.2941467835837302,
+      "smote_balanced_random_forest": 0.3068203567774143
+    },
+    "class_thresholds": {
+      "Entry": 0.9,
+      "Lead": 1.25,
+      "Mid": 1.1,
+      "Senior": 1.0
+    },
+    "classification_report": {
+      "Entry": {
+        "precision": 0.25263157894736843,
+        "recall": 0.21818181818181817,
+        "f1-score": 0.23414634146341465,
+        "support": 110.0
+      },
+      "Lead": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 55.0
+      },
+      "Mid": {
+        "precision": 0.3815261044176707,
+        "recall": 0.5026455026455027,
+        "f1-score": 0.4337899543378995,
+        "support": 189.0
+      },
+      "Senior": {
+        "precision": 0.3096774193548387,
+        "recall": 0.3287671232876712,
+        "f1-score": 0.31893687707641194,
+        "support": 146.0
+      },
+      "accuracy": 0.334,
+      "macro avg": {
+        "precision": 0.23595877567996945,
+        "recall": 0.262398611028748,
+        "f1-score": 0.24671829321943153,
+        "support": 500.0
+      },
+      "weighted avg": {
+        "precision": 0.2902216212899135,
+        "recall": 0.334,
+        "f1-score": 0.3086143659679896,
+        "support": 500.0
+      }
+    },
+    "feature_importance": [
+      {
+        "feature": "num__posting_month",
+        "importance": 0.04529648824759115
+      },
+      {
+        "feature": "num__skill_count",
+        "importance": 0.032891317997395496
+      },
+      {
+        "feature": "num__posting_quarter",
+        "importance": 0.026954385583417055
+      },
+      {
+        "feature": "num__posting_year",
+        "importance": 0.024203293694344978
+      },
+      {
+        "feature": "cat__layoffs_or_hiring_signal_Strong Hiring",
+        "importance": 0.018406865688358857
+      },
+      {
+        "feature": "cat__layoffs_or_hiring_signal_Moderate Hiring",
+        "importance": 0.01801139244949685
+      },
+      {
+        "feature": "cat__employment_type_Full-time",
+        "importance": 0.016018756024697052
+      },
+      {
+        "feature": "cat__remote_status_Hybrid",
+        "importance": 0.015512726073594062
+      },
+      {
+        "feature": "cat__industry_Healthcare",
+        "importance": 0.014830404114140164
+      },
+      {
+        "feature": "cat__industry_Education",
+        "importance": 0.014483236248908304
+      },
+      {
+        "feature": "cat__remote_status_Remote",
+        "importance": 0.01427042984358071
+      },
+      {
+        "feature": "cat__layoffs_or_hiring_signal_Neutral",
+        "importance": 0.014021722060426633
+      },
+      {
+        "feature": "num__is_remote",
+        "importance": 0.013752216980366522
+      },
+      {
+        "feature": "cat__remote_status_Onsite",
+        "importance": 0.013465885083957116
+      },
+      {
+        "feature": "cat__industry_Consulting",
+        "importance": 0.012834018714632984
+      },
+      {
+        "feature": "cat__industry_Manufacturing",
+        "importance": 0.01259253499748684
+      },
+      {
+        "feature": "cat__industry_Finance",
+        "importance": 0.012561729314177586
+      },
+      {
+        "feature": "cat__industry_Technology",
+        "importance": 0.012530468377711079
+      },
+      {
+        "feature": "cat__company_BlueOrbit",
+        "importance": 0.012494930173733213
+      },
+      {
+        "feature": "cat__job_family_Engineering",
+        "importance": 0.0115703751102815
+      }
+    ]
+  },
+  "explainability": {
+    "method": "shap_tree_explainer",
+    "summary_csv": "C:\\Users\\mert\\Downloads\\ai-data-science-job-market-intelligence-platform\\models\\shap_summary.csv",
+    "summary_plot": "C:\\Users\\mert\\Downloads\\ai-data-science-job-market-intelligence-platform\\outputs\\figures\\shap_summary.png"
+  },
+  "mlflow": {
+    "enabled": true,
+    "tracking_uri": "file:///C:/Users/mert/Downloads/ai-data-science-job-market-intelligence-platform/outputs/reports/mlruns",
+    "run_id": "2a22a9d8796f446f8e0c9529e2d88406"
+  }
+}

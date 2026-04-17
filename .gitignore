@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
+
+# Local MLflow filesystem backend
+outputs/reports/mlruns/
+
+# Generated model binaries (re-created by pipeline)
+models/*.joblib

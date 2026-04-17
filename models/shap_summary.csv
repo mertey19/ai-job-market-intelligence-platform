@@ -1,0 +1,26 @@
+feature,mean_abs_shap
+cat__job_family_Analytics,24185.537
+cat__country_USA,8899.176
+cat__location_Turkey - Istanbul,8074.9424
+cat__location_India - Bangalore,4987.3086
+cat__job_title_Research Scientist,4871.192
+"cat__skills_clean_docker, kubernetes, python",3447.4407
+"cat__skills_clean_docker, python, pytorch",3138.308
+cat__job_title_Generative Ai Engineer,2954.26
+cat__job_title_Data Analyst,2826.1067
+cat__job_title_Analytics Engineer,2759.2778
+cat__job_title_Data Scientist,2739.756
+"cat__skills_clean_experiment design, nlp, python",2337.6777
+cat__industry_Education,2068.5964
+"cat__skills_clean_mlops, opencv, python",1812.061
+"cat__skills_clean_deep learning, mlops, opencv",1688.865
+"cat__skills_clean_pandas, sql, statistics",1680.9044
+"cat__skills_clean_data modeling, excel, tableau",1656.6179
+"cat__skills_clean_langchain, llms, mlops, vector db",1628.1567
+"cat__skills_clean_data modeling, dbt, python",1604.1521
+cat__job_title_Business Intelligence Analyst,1580.6667
+"cat__skills_clean_data modeling, excel, sql, tableau",1576.8569
+"cat__skills_clean_excel, sql, tableau",1518.6805
+"cat__skills_clean_airflow, kafka, python, spark, sql",1490.8965
+"cat__skills_clean_cd, ci, docker, python, terraform",1480.167
+cat__location_USA - San Francisco,1422.846
